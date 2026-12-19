@@ -57,7 +57,7 @@ app.use(express.json());
      res.send({received:'https://image-finder-007.vercel.app/'})
    } 
     else if(req.body.question === "LW"){
-     res.send({received:'https://longest-word-in-sentense.vercel.app/'})
+     res.send({received:'https://longest-word-in-sentense006.vercel.app/'})
    } 
 })
 
