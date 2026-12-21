@@ -27,43 +27,56 @@ app.use(express.json());
         res.send({received:arr})
    
    }*/
-  if(req.body.question === "video")
+  let str = req.body.question
+
+        const request = str.toLowerCase();
+        
+  if(request === "video")
    {
       // res.send({received:'https://www.youtube.com/embed/WcB-FiKhNJM?si=5Wj2yyqurX7GlaQg'})
 
        res.send({received:'https://yt-video-search-one.vercel.app/'})
       
    }
-    else if(req.body.question === "meeting" )
+    else if(request === "meeting" )
    {
       res.send({received:'https://www.youtube.com/embed/u-j2OogHjdg?si=-CwbbUnopVwm5zrc'})
       
    }
-    else if(req.body.question === "IRCTC")
+    else if(request === "irctc")
    {
       res.send({received:'https://www.irctc.co.in/nget/train-search'})
       
    }
-   else if(req.body.question === "PNR"){
+   else if(request === "pnr"){
      res.send({received:'https://www.indianrail.gov.in/enquiry/PNR/PnrEnquiry.html'})
    }  
-    else if(req.body.question === "YT"){
+    else if(request === "yt"){
      res.send({received:'https://youtube-player007.vercel.app/'})
    }  
-    else if(req.body.question === "YTP"){
+    else if(request === "ytp"){
      res.send({received:'https://all-in-one-videos.vercel.app/'})
    } 
-    else if(req.body.question === "IF"){
+    else if(request === "if"){
      res.send({received:'https://image-finder-007.vercel.app/'})
    } 
-    else if(req.body.question === "LW"){
+    else if(request === "lw"){
      res.send({received:'https://longest-word-in-sentense001.vercel.app/'})
+   } 
+    else if(request === "rh"){
+     res.send({received:'https://react-hooks-explained007.vercel.app/'})
+   } 
+   else if(request === "pip"){
+     res.send({received:'https://reactvideos-001.vercel.app/'})
+   } 
+    else if(request === "ytpip"){
+     res.send({received:'https://youtube-picture-in-picture.vercel.app/'})
    } 
 })
 
 app.listen(5000,()=>{
 
-    console.log(">>>>>>>Server started at port 8000")
+    console.log(">>>>>>>Server started at port 5000")
 
 })
 
